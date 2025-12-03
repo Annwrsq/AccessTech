@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Блог - AccessTech</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Перейти до основного контенту</a>
+
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="index.html" aria-label="AccessTech - головна сторінка">
+                        <i class="fas fa-universal-access"></i>
+                        <span>AccessTech</span>
+                    </a>
+                </div>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Головна</a></li>
+                    <li><a href="technologies.html" class="nav-link"><i class="fas fa-microchip"></i> Технології</a></li>
+                    <li><a href="resources.html" class="nav-link"><i class="fas fa-book"></i> Ресурси</a></li>
+                    <li><a href="blog.html" class="nav-link active"><i class="fas fa-blog"></i> Блог</a></li>
+                    <li><a href="news.html" class="nav-link"><i class="fas fa-newspaper"></i> Новини</a></li>
+                    <li><a href="accessibility.html" class="nav-link"><i class="fas fa-wheelchair"></i> Доступність</a></li>
+                    <li><a href="about.html" class="nav-link"><i class="fas fa-user"></i> Про мене</a></li>
+                    <li><a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> Контакти</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" aria-label="Перемкнути тему">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="font-size-toggle" aria-label="Збільшити текст">
+                        <i class="fas fa-text-height"></i>
+                    </button>
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="page-hero">
+            <div class="container">
+                <div class="page-hero-content">
+                    <h1>Блог про доступність</h1>
+                    <p>Статті, кейси та думки експертів у сфері доступних технологій</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="blog-section">
+            <div class="container">
+                <div class="blog-layout">
+                    <div class="blog-main">
+                        <div class="blog-filters">
+                            <button class="filter-btn active" data-category="all">Всі статті</button>
+                            <button class="filter-btn" data-category="web">Веб-доступність</button>
+                            <button class="filter-btn" data-category="mobile">Мобільна доступність</button>
+                            <button class="filter-btn" data-category="tools">Інструменти</button>
+                            <button class="filter-btn" data-category="case-studies">Кейси</button>
+                        </div>
+
+                        <div class="blog-posts">
+                            <!-- Featured Post -->
+                            <article class="blog-post featured" data-category="web">
+                                <div class="post-image">
+                                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 400'%3E%3Crect width='800' height='400' fill='%233b82f6'/%3E%3Ctext x='400' y='200' font-family='Arial' font-size='24' fill='white' text-anchor='middle'%3EWCAG 3.0 Preview%3C/text%3E%3C/svg%3E" alt="WCAG 3.0 Preview">
+                                </div>
+                                <div class="post-content">
+                                    <div class="post-meta">
+                                        <span class="post-category">Веб-доступність</span>
+                                        <span class="post-date"><i class="far fa-calendar"></i> 10 Грудня 2024</span>
+                                        <span class="post-reading-time"><i class="far fa-clock"></i> 8 хв читання</span>
+                                    </div>
+                                    <h2><a href="blog-post.html">WCAG 3.0: що нового чекати у наступній версії стандартів</a></h2>
+                                    <p class="post-excerpt">Розглядаємо основні зміни у майбутній версії WCAG 3.0, новий підхід до оцінки доступності та як підготуватись до переходу...</p>
+                                    <div class="post-footer">
+                                        <div class="post-author">
+                                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='40' r='20' fill='%236b7280'/%3E%3Ccircle cx='50' cy='100' r='40' fill='%236b7280'/%3E%3C/svg%3E" alt="Анна Багрій" class="author-avatar">
+                                            <span>Анна Багрій</span>
+                                        </div>
+                                        <a href="blog-post.html" class="read-more">Читати статтю <i class="fas fa-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- Regular Posts -->
+                            <article class="blog-post" data-category="mobile">
+                                <div class="post-image">
+                                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 400'%3E%3Crect width='800' height='400' fill='%2310b981'/%3E%3Ctext x='400' y='200' font-family='Arial' font-size='24' fill='white' text-anchor='middle'%3EMobile Accessibility%3C/text%3E%3C/svg%3E" alt="Mobile Accessibility">
+                                </div>
+                                <div class="post-content">
+                                    <div class="post-meta">
+                                        <span class="post-category">Мобільна доступність</span>
+                                        <span class="post-date"><i class="far fa-calendar"></i> 5 Грудня 2024</span>
+                                        <span class="post-reading-time"><i class="far fa-clock"></i> 6 хв читання</span>
+                                    </div>
+                                    <h2><a href="blog-post.html">Доступність у мобільних додатках: особливості iOS та Android</a></h2>
+                                    <p class="post-excerpt">Порівняння підходів до доступності на двох основних мобільних платформах та практичні поради для розробників...</p>
+                                    <div class="post-footer">
+                                        <div class="post-author">
+                                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='40' r='20' fill='%236b7280'/%3E%3Ccircle cx='50' cy='100' r='40' fill='%236b7280'/%3E%3C/svg%3E" alt="Анна Багрій" class="author-avatar">
+                                            <span>Анна Багрій</span>
+                                        </div>
+                                        <a href="blog-post.html" class="read-more">Читати статтю <i class="fas fa-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="blog-post" data-category="tools">
+                                <div class="post-image">
+                                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 400'%3E%3Crect width='800' height='400' fill='%23f59e0b'/%3E%3Ctext x='400' y='200' font-family='Arial' font-size='24' fill='white' text-anchor='middle'%3EAccessibility Tools%3C/text%3E%3C/svg%3E" alt="Accessibility Tools">
+                                </div>
+                                <div class="post-content">
+                                    <div class="post-meta">
+                                        <span class="post-category">Інструменти</span>
+                                        <span class="post-date"><i class="far fa-calendar"></i> 28 Листопада 2024</span>
+                                        <span class="post-reading-time"><i class="far fa-clock"></i> 5 хв читання</span>
+                                    </div>
+                                    <h2><a href="blog-post.html">Топ-10 інструментів для тестування доступності у 2024 році</a></h2>
+                                    <p class="post-excerpt">Огляд найкращих безкоштовних та платних інструментів для автоматизованого та ручного тестування доступності...</p>
+                                    <div class="post-footer">
+                                        <div class="post-author">
+                                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='40' r='20' fill='%236b7280'/%3E%3Ccircle cx='50' cy='100' r='40' fill='%236b7280'/%3E%3C/svg%3E" alt="Анна Багрій" class="author-avatar">
+                                            <span>Анна Багрій</span>
+                                        </div>
+                                        <a href="blog-post.html" class="read-more">Читати статтю <i class="fas fa-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="blog-post" data-category="case-studies">
+                                <div class="post-image">
+                                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 400'%3E%3Crect width='800' height='400' fill='%238b5cf6'/%3E%3Ctext x='400' y='200' font-family='Arial' font-size='24' fill='white' text-anchor='middle'%3ECase Study%3C/text%3E%3C/svg%3E" alt="Case Study">
+                                </div>
+                                <div class="post-content">
+                                    <div class="post-meta">
+                                        <span class="post-category">Кейси</span>
+                                        <span class="post-date"><i class="far fa-calendar"></i> 20 Листопада 2024</span>
+                                        <span class="post-reading-time"><i class="far fa-clock"></i> 10 хв читання</span>
+                                    </div>
+                                    <h2><a href="blog-post.html">Як ми покращили доступність великого е-комерс проекту: кейс</a></h2>
+                                    <p class="post-excerpt">Детальний розбір процесу впровадження доступності на великому e-commerce проекті та отримані результати...</p>
+                                    <div class="post-footer">
+                                        <div class="post-author">
+                                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='40' r='20' fill='%236b7280'/%3E%3Ccircle cx='50' cy='100' r='40' fill='%236b7280'/%3E%3C/svg%3E" alt="Анна Багрій" class="author-avatar">
+                                            <span>Анна Багрій</span>
+                                        </div>
+                                        <a href="blog-post.html" class="read-more">Читати статтю <i class="fas fa-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="pagination">
+                            <button class="pagination-btn active">1</button>
+                            <button class="pagination-btn">2</button>
+                            <button class="pagination-btn">3</button>
+                            <button class="pagination-btn next">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <aside class="blog-sidebar">
+                        <div class="sidebar-widget">
+                            <h3>Пошук у блозі</h3>
+                            <div class="search-box">
+                                <input type="text" placeholder="Пошук статей...">
+                                <button aria-label="Пошук">
+                                    <i class="fas fa-search"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="sidebar-widget">
+                            <h3>Категорії</h3>
+                            <ul class="categories-list">
+                                <li><a href="#" data-category="web">Веб-доступність <span>12</span></a></li>
+                                <li><a href="#" data-category="mobile">Мобільна доступність <span>8</span></a></li>
+                                <li><a href="#" data-category="tools">Інструменти <span>15</span></a></li>
+                                <li><a href="#" data-category="case-studies">Кейси <span>6</span></a></li>
+                                <li><a href="#" data-category="legal">Юридичні аспекти <span>4</span></a></li>
+                            </ul>
+                        </div>
+
+                        <div class="sidebar-widget">
+                            <h3>Популярні статті</h3>
+                            <div class="popular-posts">
+                                <article class="popular-post">
+                                    <div class="popular-post-image">
+                                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%233b82f6'/%3E%3C/svg%3E" alt="Popular post">
+                                    </div>
+                                    <div class="popular-post-content">
+                                        <h4><a href="#">Як правильно використовувати ARIA-мітки</a></h4>
+                                        <span class="post-date">15 Листопада 2024</span>
+                                    </div>
+                                </article>
+
+                                <article class="popular-post">
+                                    <div class="popular-post-image">
+                                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%2310b981'/%3E%3C/svg%3E" alt="Popular post">
+                                    </div>
+                                    <div class="popular-post-content">
+                                        <h4><a href="#">Доступність форми: повний гайд</a></h4>
+                                        <span class="post-date">8 Листопада 2024</span>
+                                    </div>
+                                </article>
+
+                                <article class="popular-post">
+                                    <div class="popular-post-image">
+                                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f59e0b'/%3E%3C/svg%3E" alt="Popular post">
+                                    </div>
+                                    <div class="popular-post-content">
+                                        <h4><a href="#">Тестування з екранними читачками</a></h4>
+                                        <span class="post-date">1 Листопада 2024</span>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+
+                        <div class="sidebar-widget newsletter-widget">
+                            <h3>Розсилка</h3>
+                            <p>Підпишіться на нашу розсилку, щоб отримувати нові статті першими</p>
+                            <form class="newsletter-form">
+                                <input type="email" placeholder="Ваш email" required>
+                                <button type="submit" class="cta-button primary">
+                                    <i class="fas fa-paper-plane"></i>
+                                    Підписатися
+                                </button>
+                            </form>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <a href="index.html">
+                            <i class="fas fa-universal-access"></i>
+                            <span>AccessTech</span>
+                        </a>
+                    </div>
+                    <p class="footer-description">
+                        Робимо технології доступними для кожного. Інноваційні рішення для людей з особливими потребами.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Швидкі посилання</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Головна</a></li>
+                        <li><a href="technologies.html">Технології</a></li>
+                        <li><a href="resources.html">Ресурси</a></li>
+                        <li><a href="blog.html">Блог</a></li>
+                        <li><a href="news.html">Новини</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Послуги</h3>
+                    <ul class="footer-links">
+                        <li><a href="accessibility.html">Аудит доступності</a></li>
+                        <li><a href="technologies.html#consulting">Консультації</a></li>
+                        <li><a href="technologies.html#development">Розробка</a></li>
+                        <li><a href="technologies.html#training">Навчання</a></li>
+                        <li><a href="contact.html">Тестування</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Контакти</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-user"></i>
+                            <span>Багрій Анна Володимирівна</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+380975060796">0975060796</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:tester11062017@gmail.com">tester11062017@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Україна</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 AccessTech. Всі права захищені.</p>
+                    <div class="footer-bottom-links">
+                        <a href="privacy.html">Політика конфіденційності</a>
+                        <a href="terms.html">Умови використання</a>
+                        <a href="sitemap.html">Мапа сайту</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="accessibility-widget">
+        <button class="widget-toggle" aria-label="Панель доступності">
+            <i class="fas fa-universal-access"></i>
+        </button>
+        <div class="widget-panel">
+            <h4>Налаштування доступності</h4>
+            <div class="widget-options">
+                <button class="widget-option" data-action="increaseFont">
+                    <i class="fas fa-text-height"></i>
+                    Збільшити текст
+                </button>
+                <button class="widget-option" data-action="decreaseFont">
+                    <i class="fas fa-text-width"></i>
+                    Зменшити текст
+                </button>
+                <button class="widget-option" data-action="highContrast">
+                    <i class="fas fa-adjust"></i>
+                    Високий контраст
+                </button>
+                <button class="widget-option" data-action="grayscale">
+                    <i class="fas fa-palette"></i>
+                    Відтінки сірого
+                </button>
+                <button class="widget-option" data-action="underlineLinks">
+                    <i class="fas fa-underline"></i>
+                    Підкреслені посилання
+                </button>
+                <button class="widget-option" data-action="reset">
+                    <i class="fas fa-redo"></i>
+                    Скинути налаштування
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Blog filtering
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const blogPosts = document.querySelectorAll('.blog-post');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+
+                    const category = this.dataset.category;
+
+                    blogPosts.forEach(post => {
+                        if (category === 'all' || post.dataset.category === category) {
+                            post.style.display = 'flex';
+                        } else {
+                            post.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // Category links
+            const categoryLinks = document.querySelectorAll('.categories-list a');
+            categoryLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const category = this.dataset.category;
+                    const correspondingBtn = document.querySelector(`.filter-btn[data-category="${category}"]`);
+                    if (correspondingBtn) {
+                        correspondingBtn.click();
+                    }
+                });
+            });
+
+            // Newsletter form
+            const newsletterForm = document.querySelector('.newsletter-form');
+            if (newsletterForm) {
+                newsletterForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const email = this.querySelector('input[type="email"]').value;
+                    // Simulate subscription
+                    const btn = this.querySelector('button');
+                    btn.innerHTML = '<i class="fas fa-check"></i> Підписано!';
+                    btn.disabled = true;
+                });
+            }
+        });
+    </script>
+</body>
+</html>

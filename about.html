@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Про нас - AccessTech</title>
+    <meta name="description" content="Дізнайтеся більше про місію, команду та історію AccessTech">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <p>Завантаження AccessTech...</p>
+        </div>
+    </div>
+
+    <!-- Skip to main content -->
+    <a href="#main-content" class="skip-link">Перейти до основного вмісту</a>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">
+                    <a href="index.html">
+                        <i class="fas fa-universal-access"></i>
+                        <span>AccessTech</span>
+                    </a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="about.html" class="active">Про нас</a></li>
+                    <li><a href="index.html#technologies">Технології</a></li>
+                    <li><a href="index.html#resources">Ресурси</a></li>
+                    <li><a href="index.html#news">Новини</a></li>
+                    <li><a href="index.html#contact">Контакти</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="accessibility-btn" id="accessibilityToggle" aria-label="Налаштування доступності">
+                        <i class="fas fa-wheelchair"></i>
+                    </button>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Перемкнути тему">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <div class="burger">
+                        <div class="line1"></div>
+                        <div class="line2"></div>
+                        <div class="line3"></div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Accessibility Panel -->
+    <div class="accessibility-panel" id="accessibilityPanel">
+        <div class="container">
+            <h3>Налаштування доступності</h3>
+            <div class="accessibility-options">
+                <button id="increaseFont" class="access-option">
+                    <i class="fas fa-text-height"></i>
+                    <span>Збільшити текст</span>
+                </button>
+                <button id="decreaseFont" class="access-option">
+                    <i class="fas fa-text-width"></i>
+                    <span>Зменшити текст</span>
+                </button>
+                <button id="highContrast" class="access-option">
+                    <i class="fas fa-adjust"></i>
+                    <span>Високий контраст</span>
+                </button>
+                <button id="readPage" class="access-option">
+                    <i class="fas fa-volume-up"></i>
+                    <span>Озвучити сторінку</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content">
+                <h1>Про нас</h1>
+                <p>Дізнайтеся більше про нашу місію, команду та історію</p>
+                <nav class="breadcrumb">
+                    <a href="index.html">Головна</a>
+                    <span>/</span>
+                    <span>Про нас</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Intro -->
+    <section class="about-intro" id="main-content">
+        <div class="container">
+            <div class="about-intro-content">
+                <div class="about-intro-text">
+                    <h2>Наша місія - зробити технології доступними для кожного</h2>
+                    <p>AccessTech було засновано у 2018 році з метою створення інклюзивного майбутнього, де технології слугують інструментом для подолання бар'єрів та розкриття потенціалу кожного.</p>
+                    <p>Ми віримо, що технології можуть кардинально змінити якість життя людей з особливими потребами, надаючи їм незалежність, можливості для саморозвитку та повноцінну участь у суспільному житті.</p>
+                    <div class="about-stats">
+                        <div class="about-stat">
+                            <span class="stat-number" data-count="5">0</span>
+                            <span class="stat-label">років досвіду</span>
+                        </div>
+                        <div class="about-stat">
+                            <span class="stat-number" data-count="50">0</span>
+                            <span class="stat-label">експертів</span>
+                        </div>
+                        <div class="about-stat">
+                            <span class="stat-number" data-count="10000">0</span>
+                            <span class="stat-label">допомогли</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-intro-image">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Команда AccessTech">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Values -->
+    <section class="our-values">
+        <div class="container">
+            <div class="section-header">
+                <h2>Наші цінності</h2>
+                <p>Принципи, що керують нашою роботою та взаємодією</p>
+            </div>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Емпатія</h3>
+                    <p>Ми ставимо себе на місце тих, кому допомагаємо, щоб краще зрозуміти їхні потреби та виклики.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Інновації</h3>
+                    <p>Ми постійно шукаємо нові підходи та технології для вирішення складних завдань.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Співпраця</h3>
+                    <p>Ми працюємо разом з користувачами, експертами та партнерами для досягнення спільних цілей.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>Доступність</h3>
+                    <p>Ми прагнемо до того, щоб наші рішення були доступними для всіх, незалежно від їхніх можливостей.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team">
+        <div class="container">
+            <div class="section-header">
+                <h2>Наша команда</h2>
+                <p>Зустріньтеся з експертами, які роблять наш проект можливим</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Олександр Петренко">
+                    </div>
+                    <div class="member-info">
+                        <h3>Олександр Петренко</h3>
+                        <p class="member-role">Засновник & CEO</p>
+                        <p>Олександр має 10-річний досвід у сфері доступних технологій та є прихильником інклюзивного дизайну.</p>
+                        <div class="member-social">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Марія Коваленко">
+                    </div>
+                    <div class="member-info">
+                        <h3>Марія Коваленко</h3>
+                        <p class="member-role">Технічний директор</p>
+                        <p>Марія спеціалізується на розробці доступних інтерфейсів та має досвід роботи з технологіями для людей з вадами зору.</p>
+                        <div class="member-social">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Андрій Шевченко">
+                    </div>
+                    <div class="member-info">
+                        <h3>Андрій Шевченко</h3>
+                        <p class="member-role">Експерт з доступності</p>
+                        <p>Андрій має особистий досвід використання технологій для людей з обмеженою рухливістю та консультує з питань доступності.</p>
+                        <div class="member-social">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Ірина Бойко">
+                    </div>
+                    <div class="member-info">
+                        <h3>Ірина Бойко</h3>
+                        <p class="member-role">Координатор проектів</p>
+                        <p>Ірина координує співпрацю з організаціями та волонтерами, забезпечуючи ефективну реалізацію наших ініціатив.</p>
+                        <div class="member-social">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- History Timeline -->
+    <section class="history">
+        <div class="container">
+            <div class="section-header">
+                <h2>Наша історія</h2>
+                <p>Ключові моменти розвитку AccessTech</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2018</div>
+                    <div class="timeline-content">
+                        <h3>Заснування AccessTech</h3>
+                        <p>Олександр Петренко заснував AccessTech з метою створення платформи для обміну знаннями про доступні технології.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2019</div>
+                    <div class="timeline-content">
+                        <h3>Запуск першого каталогу технологій</h3>
+                        <p>Ми створили перший в Україні повний каталог технологій для людей з особливими потребами.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2020</div>
+                    <div class="timeline-content">
+                        <h3>Партнерство з міжнародними організаціями</h3>
+                        <p>Установлено співпрацю з провідними міжнародними організаціями в галузі доступних технологій.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2021</div>
+                    <div class="timeline-content">
+                        <h3>Запуск програми консультування</h3>
+                        <p>Ми розпочали надавати індивідуальні консультації з вибору та використання технологій.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2022</div>
+                    <div class="timeline-content">
+                        <h3>Розширення команди та сервісів</h3>
+                        <p>Команда зросла до 15 осіб, ми запустили нові сервіси та розширили географію діяльності.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2023</div>
+                    <div class="timeline-content">
+                        <h3>Запуск власних розробок</h3>
+                        <p>Ми почали розробку власних рішень, адаптованих до потреб українських користувачів.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="partners">
+        <div class="container">
+            <div class="section-header">
+                <h2>Наші партнери</h2>
+                <p>Організації, з якими ми співпрацюємо для досягнення спільних цілей</p>
+            </div>
+            <div class="partners-grid">
+                <div class="partner-logo">
+                    <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" alt="Партнер 1">
+                </div>
+                <div class="partner-logo">
+                    <img src="https://images.unsplash.com/photo-1551836026-d5c2e0c49b13?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" alt="Партнер 2">
+                </div>
+                <div class="partner-logo">
+                    <img src="https://images.unsplash.com/photo-1565689228866-1d7afc55a55b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" alt="Партнер 3">
+                </div>
+                <div class="partner-logo">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" alt="Партнер 4">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="about-cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Приєднуйтесь до нашої місії</h2>
+                <p>Разом ми можемо зробити технології доступними для кожного</p>
+                <div class="cta-actions">
+                    <a href="index.html#contact" class="btn btn-primary">Зв'язатися з нами</a>
+                    <a href="index.html#resources" class="btn btn-outline">Дослідити ресурси</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <a href="index.html">
+                            <i class="fas fa-universal-access"></i>
+                            <span>AccessTech</span>
+                        </a>
+                    </div>
+                    <p>Інноваційні технології для покращення якості життя людей з особливими потребами</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Швидкі посилання</h3>
+                    <ul>
+                        <li><a href="index.html">Головна</a></li>
+                        <li><a href="about.html">Про нас</a></li>
+                        <li><a href="index.html#technologies">Технології</a></li>
+                        <li><a href="index.html#resources">Ресурси</a></li>
+                        <li><a href="index.html#news">Новини</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Технології</h3>
+                    <ul>
+                        <li><a href="#">Для вад зору</a></li>
+                        <li><a href="#">Для вад слуху</a></li>
+                        <li><a href="#">Для обмеженої рухливості</a></li>
+                        <li><a href="#">Когнітивні технології</a></li>
+                        <li><a href="#">Допоміжні пристрої</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Контакти</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> м. Київ, вул. Технологічна, 15</li>
+                        <li><i class="fas fa-phone"></i> +380 44 123 45 67</li>
+                        <li><i class="fas fa-envelope"></i> info@accesstech.ua</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AccessTech. Всі права захищені.</p>
+                <div class="footer-links">
+                    <a href="#">Політика конфіденційності</a>
+                    <a href="#">Умови використання</a>
+                    <a href="#">Карта сайту</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Повернутися до початку">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="data.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>

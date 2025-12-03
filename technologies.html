@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Технології - AccessTech</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Перейти до основного контенту</a>
+
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="index.html" aria-label="AccessTech - головна сторінка">
+                        <i class="fas fa-universal-access"></i>
+                        <span>AccessTech</span>
+                    </a>
+                </div>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Головна</a></li>
+                    <li><a href="technologies.html" class="nav-link active"><i class="fas fa-microchip"></i> Технології</a></li>
+                    <li><a href="resources.html" class="nav-link"><i class="fas fa-book"></i> Ресурси</a></li>
+                    <li><a href="blog.html" class="nav-link"><i class="fas fa-blog"></i> Блог</a></li>
+                    <li><a href="news.html" class="nav-link"><i class="fas fa-newspaper"></i> Новини</a></li>
+                    <li><a href="accessibility.html" class="nav-link"><i class="fas fa-wheelchair"></i> Доступність</a></li>
+                    <li><a href="about.html" class="nav-link"><i class="fas fa-user"></i> Про мене</a></li>
+                    <li><a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> Контакти</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" aria-label="Перемкнути тему">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="font-size-toggle" aria-label="Збільшити текст">
+                        <i class="fas fa-text-height"></i>
+                    </button>
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="page-hero">
+            <div class="container">
+                <div class="page-hero-content">
+                    <h1>Сучасні технології доступності</h1>
+                    <p>Інноваційні рішення для різних типів особливих потреб</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="technologies-section">
+            <div class="container">
+                <div class="tech-categories">
+                    <div class="category-nav">
+                        <button class="category-btn active" data-category="all">Всі технології</button>
+                        <button class="category-btn" data-category="vision">Порушення зору</button>
+                        <button class="category-btn" data-category="hearing">Порушення слуху</button>
+                        <button class="category-btn" data-category="mobility">Рухливість</button>
+                        <button class="category-btn" data-category="cognitive">Когнітивні</button>
+                        <button class="category-btn" data-category="speech">Мовлення</button>
+                    </div>
+
+                    <div class="tech-grid">
+                        <!-- Vision Technologies -->
+                        <article class="tech-card" data-category="vision">
+                            <div class="tech-header">
+                                <div class="tech-icon">
+                                    <i class="fas fa-eye"></i>
+                                </div>
+                                <h3>Екранні читачки</h3>
+                                <span class="tech-level">Для сліпих</span>
+                            </div>
+                            <div class="tech-content">
+                                <p class="tech-description">Програмне забезпечення, що перетворює текст на мову або шрифт Брайля.</p>
+                                <ul class="tech-features">
+                                    <li>JAWS, NVDA, VoiceOver</li>
+                                    <li>Підтримка шрифту Брайля</li>
+                                    <li>Навігація за заголовками</li>
+                                    <li>Оголошення landmarks</li>
+                                </ul>
+                                <div class="tech-examples">
+                                    <strong>Популярні рішення:</strong>
+                                    <div class="example-tags">
+                                        <span class="example-tag">NVDA</span>
+                                        <span class="example-tag">JAWS</span>
+                                        <span class="example-tag">VoiceOver</span>
+                                        <span class="example-tag">TalkBack</span>
+                                    </div>
+                                </div>
+                                <div class="tech-links">
+                                    <a href="#" class="tech-link">
+                                        <i class="fas fa-download"></i>
+                                        Завантажити NVDA
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="tech-card" data-category="vision">
+                            <div class="tech-header">
+                                <div class="tech-icon">
+                                    <i class="fas fa-search"></i>
+                                </div>
+                                <h3>Розпізнавання об'єктів</h3>
+                                <span class="tech-level">Для слабкозорих</span>
+                            </div>
+                            <div class="tech-content">
+                                <p class="tech-description">Додатки, що розпізнають об'єкти, текст та людей за допомогою камери.</p>
+                                <ul class="tech-features">
+                                    <li>Розпізнавання тексту</li>
+                                    <li>Ідентифікація об'єктів</li>
+                                    <li>Розпізнавання кольорів</li>
+                                    <li>Аудіо-опис середовища</li>
+                                </ul>
+                                <div class="tech-examples">
+                                    <strong>Популярні рішення:</strong>
+                                    <div class="example-tags">
+                                        <span class="example-tag">Seeing AI</span>
+                                        <span class="example-tag">Envision AI</span>
+                                        <span class="example-tag">Be My Eyes</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Hearing Technologies -->
+                        <article class="tech-card" data-category="hearing">
+                            <div class="tech-header">
+                                <div class="tech-icon">
+                                    <i class="fas fa-ear-deaf"></i>
+                                </div>
+                                <h3>Субтитри та титри</h3>
+                                <span class="tech-level">Для глухих</span>
+                            </div>
+                            <div class="tech-content">
+                                <p class="tech-description">Технології автоматичного створення субтитрів для відео та аудіо.</p>
+                                <ul class="tech-features">
+                                    <li>Автоматичне розпізнавання мови</li>
+                                    <li>Синхронізація з аудіо</li>
+                                    <li>Підтримка різних мов</li>
+                                    <li>Редагування вручну</li>
+                                </ul>
+                                <div class="tech-examples">
+                                    <strong>Популярні рішення:</strong>
+                                    <div class="example-tags">
+                                        <span class="example-tag">YouTube Studio</span>
+                                        <span class="example-tag">Otter.ai</span>
+                                        <span class="example-tag">Rev.com</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="tech-card" data-category="hearing">
+                            <div class="tech-header">
+                                <div class="tech-icon">
+                                    <i class="fas fa-assistive-listening-systems"></i>
+                                </div>
+                                <h3>Слухові апарати</h3>
+                                <span class="tech-level">Для слабочуючих</span>
+                            </div>
+                            <div class="tech-content">
+                                <p class="tech-description">Сучасні слухові апарати з Bluetooth та AI-функціями.</p>
+                                <ul class="tech-features">
+                                    <li>Bluetooth-підключення</li>
+                                    <li>Шумозаглушення</li>
+                                    <li>Налаштування через додаток</li>
+                                    <li>Підсилення конкретних частот</li>
+                                </ul>
+                                <div class="tech-examples">
+                                    <strong>Популярні бренди:</strong>
+                                    <div class="example-tags">
+                                        <span class="example-tag">Phonak</span>
+                                        <span class="example-tag">Oticon</span>
+                                        <span class="example-tag">Signia</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Mobility Technologies -->
+                        <article class="tech-card" data-category="mobility">
+                            <div class="tech-header">
+                                <div class="tech-icon">
+                                    <i class="fas fa-wheelchair"></i>
+                                </div>
+                                <h3>Голосове керування</h3>
+                                <span class="tech-level">Для всіх</span>
+                            </div>
+                            <div class="tech-content">
+                                <p class="tech-description">Системи керування пристроями за допомогою голосових команд.</p>
+                                <ul class="tech-features">
+                                    <li>Smart home інтеграція</li>
+                                    <li>Голосові помічники</li>
+                                    <li>Автоматизація сценаріїв</li>
+                                    <li>Мультимодальне керування</li>
+                                </ul>
+                                <div class="tech-examples">
+                                    <strong>Популярні рішення:</strong>
+                                    <div class="example-tags">
+                                        <span class="example-tag">Amazon Alexa</span>
+                                        <span class="example-tag">Google Assistant</span>
+                                        <span class="example-tag">Apple Siri</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="tech-card" data-category="mobility">
+                            <div class="tech-header">
+                                <div class="tech-icon">
+                                    <i class="fas fa-eye"></i>
+                                </div>
+                                <h3>Відстеження погляду</h3>
+                                <span class="tech-level">Для важких порушень</span>
+                            </div>
+                            <div class="tech-content">
+                                <p class="tech-description">Технології керування комп'ютером за допомогою руху очей.</p>
+                                <ul class="tech-features">
+                                    <li>Точне відстеження погляду</li>
+                                    <li>Керування курсором</li>
+                                    <li>Введення тексту</li>
+                                    <li>Інтеграція з ОС</li>
+                                </ul>
+                                <div class="tech-examples">
+                                    <strong>Популярні рішення:</strong>
+                                    <div class="example-tags">
+                                        <span class="example-tag">Tobii Dynavox</span>
+                                        <span class="example-tag">EyeTech</span>
+                                        <span class="example-tag">MyGaze</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Cognitive Technologies -->
+                        <article class="tech-card" data-category="cognitive">
+                            <div class="tech-header">
+                                <div class="tech-icon">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                                <h3>Програми для розвитку</h3>
+                                <span class="tech-level">Для навчання</span>
+                            </div>
+                            <div class="tech-content">
+                                <p class="tech-description">Інтерактивні додатки для розвитку соціальних та когнітивних навичок.</p>
+                                <ul class="tech-features">
+                                    <li>Ігрові механіки</li>
+                                    <li>Соціальні сценарії</li>
+                                    <li>Тренування пам'яті</li>
+                                    <li>Персоналізований підхід</li>
+                                </ul>
+                                <div class="tech-examples">
+                                    <strong>Популярні рішення:</strong>
+                                    <div class="example-tags">
+                                        <span class="example-tag">AutismXpress</span>
+                                        <span class="example-tag">ChoiceWorks</span>
+                                        <span class="example-tag">Social Stories</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="tech-card" data-category="cognitive">
+                            <div class="tech-header">
+                                <div class="tech-icon">
+                                    <i class="fas fa-tasks"></i>
+                                </div>
+                                <h3>Таймери та нагадувачі</h3>
+                                <span class="tech-level">Для організації</span>
+                            </div>
+                            <div class="tech-content">
+                                <p class="tech-description">Інструменти для планування та організації повсякденних завдань.</p>
+                                <ul class="tech-features">
+                                    <li>Візуальні таймери</li>
+                                    <li>Голосові нагадування</li>
+                                    <li>Побудова рутини</li>
+                                    <li>Візуальні розклади</li>
+                                </ul>
+                                <div class="tech-examples">
+                                    <strong>Популярні рішення:</strong>
+                                    <div class="example-tags">
+                                        <span class="example-tag">Time Timer</span>
+                                        <span class="example-tag">First Then Visual</span>
+                                        <span class="example-tag">Choiceworks</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Speech Technologies -->
+                        <article class="tech-card" data-category="speech">
+                            <div class="tech-header">
+                                <div class="tech-icon">
+                                    <i class="fas fa-comments"></i>
+                                </div>
+                                <h3>AAC Системи</h3>
+                                <span class="tech-level">Альтернативна комунікація</span>
+                            </div>
+                            <div class="tech-content">
+                                <p class="tech-description">Технології для допомоги у комунікації для людей з мовленнєвими порушеннями.</p>
+                                <ul class="tech-features">
+                                    <li>Символьні комунікатори</li>
+                                    <li>Голосові синтезатори</li>
+                                    <li>Персоналізовані словники</li>
+                                    <li>Предиктивний ввід</li>
+                                </ul>
+                                <div class="tech-examples">
+                                    <strong>Популярні рішення:</strong>
+                                    <div class="example-tags">
+                                        <span class="example-tag">Proloquo2Go</span>
+                                        <span class="example-tag">TouchChat</span>
+                                        <span class="example-tag">LAMP Words</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="tech-comparison">
+                    <h2>Порівняння технологій</h2>
+                    <div class="comparison-table">
+                        <div class="table-header">
+                            <div class="table-cell">Технологія</div>
+                            <div class="table-cell">Цільова аудиторія</div>
+                            <div class="table-cell">Вартість</div>
+                            <div class="table-cell">Складність використання</div>
+                            <div class="table-cell">Ефективність</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">Екранні читачки</div>
+                            <div class="table-cell">Сліпі та слабкозорі</div>
+                            <div class="table-cell">$0 - $1200</div>
+                            <div class="table-cell">
+                                <div class="difficulty-bar">
+                                    <div class="difficulty-fill high"></div>
+                                </div>
+                            </div>
+                            <div class="table-cell">
+                                <div class="efficiency high">Висока</div>
+                            </div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">Голосове керування</div>
+                            <div class="table-cell">Люди з обмеженням рухливості</div>
+                            <div class="table-cell">$50 - $300</div>
+                            <div class="table-cell">
+                                <div class="difficulty-bar">
+                                    <div class="difficulty-fill medium"></div>
+                                </div>
+                            </div>
+                            <div class="table-cell">
+                                <div class="efficiency high">Висока</div>
+                            </div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">AAC Системи</div>
+                            <div class="table-cell">Люди з мовленнєвими порушеннями</div>
+                            <div class="table-cell">$200 - $8000</div>
+                            <div class="table-cell">
+                                <div class="difficulty-bar">
+                                    <div class="difficulty-fill medium"></div>
+                                </div>
+                            </div>
+                            <div class="table-cell">
+                                <div class="efficiency high">Висока</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="implementation-guide">
+                    <h2>Як обрати технологію?</h2>
+                    <div class="guide-steps">
+                        <div class="guide-step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h3>Оцініть потреби</h3>
+                                <p>Визначте конкретні потреби та обмеження користувача. Проведіть оцінку з фахівцем.</p>
+                            </div>
+                        </div>
+                        <div class="guide-step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h3>Дослідіть опції</h3>
+                                <p>Вивчіть доступні технології, їх функціонал, вартість та відгуки інших користувачів.</p>
+                            </div>
+                        </div>
+                        <div class="guide-step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h3>Протестуйте</h3>
+                                <p>Організуйте пробне використання технології перед покупкою.</p>
+                            </div>
+                        </div>
+                        <div class="guide-step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h3>Навчіться використовувати</h3>
+                                <p>Пройдіть навчання та отримайте підтримку для ефективного використання технології.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="consultation-section">
+            <div class="container">
+                <div class="consultation-content">
+                    <div class="consultation-text">
+                        <h2>Потрібна допомога з вибором технології?</h2>
+                        <p>Я допоможу підібрати оптимальне рішення для ваших конкретних потреб</p>
+                        <ul class="consultation-benefits">
+                            <li><i class="fas fa-check"></i> Безкоштовна консультація</li>
+                            <li><i class="fas fa-check"></i> Індивідуальний підхід</li>
+                            <li><i class="fas fa-check"></i> Демонстрація технологій</li>
+                            <li><i class="fas fa-check"></i> Підтримка після впровадження</li>
+                        </ul>
+                    </div>
+                    <div class="consultation-form">
+                        <h3>Записатися на консультацію</h3>
+                        <form class="consultation-form-inner">
+                            <div class="form-group">
+                                <input type="text" placeholder="Ваше ім'я" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Email" required>
+                            </div>
+                            <div class="form-group">
+                                <select required>
+                                    <option value="">Оберіть тип потреби</option>
+                                    <option value="vision">Порушення зору</option>
+                                    <option value="hearing">Порушення слуху</option>
+                                    <option value="mobility">Обмеження рухливості</option>
+                                    <option value="cognitive">Когнітивні особливості</option>
+                                    <option value="speech">Мовленнєві порушення</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="cta-button primary full-width">
+                                <i class="fas fa-calendar-check"></i>
+                                Записатися на консультацію
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <a href="index.html">
+                            <i class="fas fa-universal-access"></i>
+                            <span>AccessTech</span>
+                        </a>
+                    </div>
+                    <p class="footer-description">
+                        Робимо технології доступними для кожного. Інноваційні рішення для людей з особливими потребами.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Швидкі посилання</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Головна</a></li>
+                        <li><a href="technologies.html">Технології</a></li>
+                        <li><a href="resources.html">Ресурси</a></li>
+                        <li><a href="blog.html">Блог</a></li>
+                        <li><a href="news.html">Новини</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Послуги</h3>
+                    <ul class="footer-links">
+                        <li><a href="accessibility.html">Аудит доступності</a></li>
+                        <li><a href="technologies.html#consulting">Консультації</a></li>
+                        <li><a href="technologies.html#development">Розробка</a></li>
+                        <li><a href="technologies.html#training">Навчання</a></li>
+                        <li><a href="contact.html">Тестування</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Контакти</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-user"></i>
+                            <span>Багрій Анна Володимирівна</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+380975060796">0975060796</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:tester11062017@gmail.com">tester11062017@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Україна</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 AccessTech. Всі права захищені.</p>
+                    <div class="footer-bottom-links">
+                        <a href="privacy.html">Політика конфіденційності</a>
+                        <a href="terms.html">Умови використання</a>
+                        <a href="sitemap.html">Мапа сайту</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="accessibility-widget">
+        <button class="widget-toggle" aria-label="Панель доступності">
+            <i class="fas fa-universal-access"></i>
+        </button>
+        <div class="widget-panel">
+            <h4>Налаштування доступності</h4>
+            <div class="widget-options">
+                <button class="widget-option" data-action="increaseFont">
+                    <i class="fas fa-text-height"></i>
+                    Збільшити текст
+                </button>
+                <button class="widget-option" data-action="decreaseFont">
+                    <i class="fas fa-text-width"></i>
+                    Зменшити текст
+                </button>
+                <button class="widget-option" data-action="highContrast">
+                    <i class="fas fa-adjust"></i>
+                    Високий контраст
+                </button>
+                <button class="widget-option" data-action="grayscale">
+                    <i class="fas fa-palette"></i>
+                    Відтінки сірого
+                </button>
+                <button class="widget-option" data-action="underlineLinks">
+                    <i class="fas fa-underline"></i>
+                    Підкреслені посилання
+                </button>
+                <button class="widget-option" data-action="reset">
+                    <i class="fas fa-redo"></i>
+                    Скинути налаштування
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Technologies filtering
+        document.addEventListener('DOMContentLoaded', function() {
+            const categoryBtns = document.querySelectorAll('.category-btn');
+            const techCards = document.querySelectorAll('.tech-card');
+
+            categoryBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    categoryBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+
+                    const category = this.dataset.category;
+
+                    techCards.forEach(card => {
+                        if (category === 'all' || card.dataset.category === category) {
+                            card.style.display = 'block';
+                            setTimeout(() => card.classList.add('animate-in'), 100);
+                        } else {
+                            card.classList.remove('animate-in');
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // Consultation form
+            const consultationForm = document.querySelector('.consultation-form-inner');
+            if (consultationForm) {
+                consultationForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const submitBtn = this.querySelector('button[type="submit"]');
+                    const originalText = submitBtn.innerHTML;
+                    
+                    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Відправка...';
+                    submitBtn.disabled = true;
+
+                    setTimeout(() => {
+                        submitBtn.innerHTML = '<i class="fas fa-check"></i> Заявку відправлено!';
+                        this.reset();
+                        
+                        setTimeout(() => {
+                            submitBtn.innerHTML = originalText;
+                            submitBtn.disabled = false;
+                        }, 3000);
+                    }, 2000);
+                });
+            }
+        });
+    </script>
+</body>
+</html>

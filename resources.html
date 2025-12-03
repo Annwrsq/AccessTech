@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ресурси - AccessTech</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Перейти до основного контенту</a>
+
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="index.html" aria-label="AccessTech - головна сторінка">
+                        <i class="fas fa-universal-access"></i>
+                        <span>AccessTech</span>
+                    </a>
+                </div>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Головна</a></li>
+                    <li><a href="technologies.html" class="nav-link"><i class="fas fa-microchip"></i> Технології</a></li>
+                    <li><a href="resources.html" class="nav-link active"><i class="fas fa-book"></i> Ресурси</a></li>
+                    <li><a href="blog.html" class="nav-link"><i class="fas fa-blog"></i> Блог</a></li>
+                    <li><a href="news.html" class="nav-link"><i class="fas fa-newspaper"></i> Новини</a></li>
+                    <li><a href="accessibility.html" class="nav-link"><i class="fas fa-wheelchair"></i> Доступність</a></li>
+                    <li><a href="about.html" class="nav-link"><i class="fas fa-user"></i> Про мене</a></li>
+                    <li><a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> Контакти</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" aria-label="Перемкнути тему">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="font-size-toggle" aria-label="Збільшити текст">
+                        <i class="fas fa-text-height"></i>
+                    </button>
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="page-hero">
+            <div class="container">
+                <div class="page-hero-content">
+                    <h1>Корисні ресурси</h1>
+                    <p>Збірка найкращих інструментів, гайдів та матеріалів з доступності</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="resources-section">
+            <div class="container">
+                <div class="resources-categories">
+                    <div class="category-filters">
+                        <button class="filter-btn active" data-filter="all">Всі ресурси</button>
+                        <button class="filter-btn" data-filter="tools">Інструменти</button>
+                        <button class="filter-btn" data-filter="guides">Гайди</button>
+                        <button class="filter-btn" data-filter="standards">Стандарти</button>
+                        <button class="filter-btn" data-filter="software">ПЗ</button>
+                    </div>
+
+                    <div class="resources-grid">
+                        <!-- Tools -->
+                        <article class="resource-card" data-category="tools">
+                            <div class="resource-icon">
+                                <i class="fas fa-tools"></i>
+                            </div>
+                            <div class="resource-content">
+                                <h3>WAVE Evaluation Tool</h3>
+                                <p>Веб-інструмент для оцінки доступності веб-сайтів</p>
+                                <div class="resource-meta">
+                                    <span class="resource-type">Інструмент</span>
+                                    <span class="resource-difficulty">Для початківців</span>
+                                </div>
+                                <a href="https://wave.webaim.org/" class="resource-link" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    Перейти до інструменту
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="resource-card" data-category="tools">
+                            <div class="resource-icon">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <div class="resource-content">
+                                <h3>Color Contrast Analyzer</h3>
+                                <p>Інструмент для перевірки контрастності кольорів</p>
+                                <div class="resource-meta">
+                                    <span class="resource-type">Інструмент</span>
+                                    <span class="resource-difficulty">Для початківців</span>
+                                </div>
+                                <a href="https://developer.paciellogroup.com/resources/contrastanalyser/" class="resource-link" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    Завантажити
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Guides -->
+                        <article class="resource-card" data-category="guides">
+                            <div class="resource-icon">
+                                <i class="fas fa-book-open"></i>
+                            </div>
+                            <div class="resource-content">
+                                <h3>WCAG 2.1 Checklist</h3>
+                                <p>Повний чекліст для перевірки відповідності WCAG 2.1</p>
+                                <div class="resource-meta">
+                                    <span class="resource-type">Гайд</span>
+                                    <span class="resource-difficulty">Для розробників</span>
+                                </div>
+                                <a href="#" class="resource-link">
+                                    <i class="fas fa-download"></i>
+                                    Завантажити PDF
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="resource-card" data-category="guides">
+                            <div class="resource-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <div class="resource-content">
+                                <h3>Mobile Accessibility Guide</h3>
+                                <p>Посібник з доступності для мобільних додатків</p>
+                                <div class="resource-meta">
+                                    <span class="resource-type">Гайд</span>
+                                    <span class="resource-difficulty">Для розробників</span>
+                                </div>
+                                <a href="#" class="resource-link">
+                                    <i class="fas fa-download"></i>
+                                    Завантажити PDF
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Standards -->
+                        <article class="resource-card" data-category="standards">
+                            <div class="resource-icon">
+                                <i class="fas fa-file-alt"></i>
+                            </div>
+                            <div class="resource-content">
+                                <h3>WCAG 2.1 Official</h3>
+                                <p>Офіційна специфікація Web Content Accessibility Guidelines</p>
+                                <div class="resource-meta">
+                                    <span class="resource-type">Стандарт</span>
+                                    <span class="resource-difficulty">Для експертів</span>
+                                </div>
+                                <a href="https://www.w3.org/TR/WCAG21/" class="resource-link" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    Читати стандарт
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="resource-card" data-category="standards">
+                            <div class="resource-icon">
+                                <i class="fas fa-gavel"></i>
+                            </div>
+                            <div class="resource-content">
+                                <h3>ADA Requirements</h3>
+                                <p>Вимоги Americans with Disabilities Act для веб-сайтів</p>
+                                <div class="resource-meta">
+                                    <span class="resource-type">Стандарт</span>
+                                    <span class="resource-difficulty">Для експертів</span>
+                                </div>
+                                <a href="#" class="resource-link">
+                                    <i class="fas fa-download"></i>
+                                    Завантажити огляд
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Software -->
+                        <article class="resource-card" data-category="software">
+                            <div class="resource-icon">
+                                <i class="fas fa-desktop"></i>
+                            </div>
+                            <div class="resource-content">
+                                <h3>NVDA Screen Reader</h3>
+                                <p>Безкоштовний екранний читач для Windows</p>
+                                <div class="resource-meta">
+                                    <span class="resource-type">ПЗ</span>
+                                    <span class="resource-difficulty">Для всіх</span>
+                                </div>
+                                <a href="https://www.nvaccess.org/" class="resource-link" target="_blank">
+                                    <i class="fas fa-download"></i>
+                                    Завантажити
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="resource-card" data-category="software">
+                            <div class="resource-icon">
+                                <i class="fas fa-keyboard"></i>
+                            </div>
+                            <div class="resource-content">
+                                <h3>Dragon NaturallySpeaking</h3>
+                                <p>ПРО для розпізнавання мови та голосового керування</p>
+                                <div class="resource-meta">
+                                    <span class="resource-type">ПЗ</span>
+                                    <span class="resource-difficulty">Для користувачів</span>
+                                </div>
+                                <a href="#" class="resource-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    Дізнатися більше
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="downloads-section">
+                    <h2>Наші матеріали</h2>
+                    <div class="downloads-grid">
+                        <div class="download-card">
+                            <div class="download-icon">
+                                <i class="fas fa-checklist"></i>
+                            </div>
+                            <h3>Чекліст доступності</h3>
+                            <p>Повний чекліст для аудиту веб-доступності</p>
+                            <button class="download-btn" data-file="checklist.pdf">
+                                <i class="fas fa-download"></i>
+                                Завантажити (PDF, 2.1 MB)
+                            </button>
+                        </div>
+
+                        <div class="download-card">
+                            <div class="download-icon">
+                                <i class="fas fa-presentation"></i>
+                            </div>
+                            <h3>Презентація про доступність</h3>
+                            <p>Готові слайди для проведення тренінгів</p>
+                            <button class="download-btn" data-file="presentation.pptx">
+                                <i class="fas fa-download"></i>
+                                Завантажити (PPTX, 15.3 MB)
+                            </button>
+                        </div>
+
+                        <div class="download-card">
+                            <div class="download-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <h3>Приклади коду</h3>
+                            <p>Зразки доступного HTML, CSS та JavaScript</p>
+                            <button class="download-btn" data-file="code-examples.zip">
+                                <i class="fas fa-download"></i>
+                                Завантажити (ZIP, 4.7 MB)
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <a href="index.html">
+                            <i class="fas fa-universal-access"></i>
+                            <span>AccessTech</span>
+                        </a>
+                    </div>
+                    <p class="footer-description">
+                        Робимо технології доступними для кожного. Інноваційні рішення для людей з особливими потребами.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Швидкі посилання</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Головна</a></li>
+                        <li><a href="technologies.html">Технології</a></li>
+                        <li><a href="resources.html">Ресурси</a></li>
+                        <li><a href="blog.html">Блог</a></li>
+                        <li><a href="news.html">Новини</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Послуги</h3>
+                    <ul class="footer-links">
+                        <li><a href="accessibility.html">Аудит доступності</a></li>
+                        <li><a href="technologies.html#consulting">Консультації</a></li>
+                        <li><a href="technologies.html#development">Розробка</a></li>
+                        <li><a href="technologies.html#training">Навчання</a></li>
+                        <li><a href="contact.html">Тестування</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Контакти</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-user"></i>
+                            <span>Багрій Анна Володимирівна</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+380975060796">0975060796</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:tester11062017@gmail.com">tester11062017@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Україна</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 AccessTech. Всі права захищені.</p>
+                    <div class="footer-bottom-links">
+                        <a href="privacy.html">Політика конфіденційності</a>
+                        <a href="terms.html">Умови використання</a>
+                        <a href="sitemap.html">Мапа сайту</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="accessibility-widget">
+        <button class="widget-toggle" aria-label="Панель доступності">
+            <i class="fas fa-universal-access"></i>
+        </button>
+        <div class="widget-panel">
+            <h4>Налаштування доступності</h4>
+            <div class="widget-options">
+                <button class="widget-option" data-action="increaseFont">
+                    <i class="fas fa-text-height"></i>
+                    Збільшити текст
+                </button>
+                <button class="widget-option" data-action="decreaseFont">
+                    <i class="fas fa-text-width"></i>
+                    Зменшити текст
+                </button>
+                <button class="widget-option" data-action="highContrast">
+                    <i class="fas fa-adjust"></i>
+                    Високий контраст
+                </button>
+                <button class="widget-option" data-action="grayscale">
+                    <i class="fas fa-palette"></i>
+                    Відтінки сірого
+                </button>
+                <button class="widget-option" data-action="underlineLinks">
+                    <i class="fas fa-underline"></i>
+                    Підкреслені посилання
+                </button>
+                <button class="widget-option" data-action="reset">
+                    <i class="fas fa-redo"></i>
+                    Скинути налаштування
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Resources filtering
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const resourceCards = document.querySelectorAll('.resource-card');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+
+                    const filter = this.dataset.filter;
+
+                    resourceCards.forEach(card => {
+                        if (filter === 'all' || card.dataset.category === filter) {
+                            card.style.display = 'block';
+                            setTimeout(() => card.classList.add('animate-in'), 100);
+                        } else {
+                            card.classList.remove('animate-in');
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // Download buttons
+            const downloadBtns = document.querySelectorAll('.download-btn');
+            downloadBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const fileName = this.dataset.file;
+                    // Simulate download
+                    this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Завантаження...';
+                    setTimeout(() => {
+                        this.innerHTML = '<i class="fas fa-check"></i> Завантажено!';
+                        setTimeout(() => {
+                            this.innerHTML = '<i class="fas fa-download"></i> Завантажити знову';
+                        }, 2000);
+                    }, 1500);
+                });
+            });
+        });
+    </script>
+</body>
+</html>

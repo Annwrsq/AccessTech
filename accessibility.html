@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Стандарти доступності - AccessTech</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Перейти до основного контенту</a>
+
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="index.html" aria-label="AccessTech - головна сторінка">
+                        <i class="fas fa-universal-access"></i>
+                        <span>AccessTech</span>
+                    </a>
+                </div>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Головна</a></li>
+                    <li><a href="technologies.html" class="nav-link"><i class="fas fa-microchip"></i> Технології</a></li>
+                    <li><a href="resources.html" class="nav-link"><i class="fas fa-book"></i> Ресурси</a></li>
+                    <li><a href="blog.html" class="nav-link"><i class="fas fa-blog"></i> Блог</a></li>
+                    <li><a href="news.html" class="nav-link"><i class="fas fa-newspaper"></i> Новини</a></li>
+                    <li><a href="accessibility.html" class="nav-link active"><i class="fas fa-wheelchair"></i> Доступність</a></li>
+                    <li><a href="about.html" class="nav-link"><i class="fas fa-user"></i> Про мене</a></li>
+                    <li><a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> Контакти</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" aria-label="Перемкнути тему">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="font-size-toggle" aria-label="Збільшити текст">
+                        <i class="fas fa-text-height"></i>
+                    </button>
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="page-hero">
+            <div class="container">
+                <div class="page-hero-content">
+                    <h1>Стандарти доступності</h1>
+                    <p>Розуміння та впровадження міжнародних стандартів веб-доступності</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="standards-section">
+            <div class="container">
+                <div class="standards-overview">
+                    <h2>Ключові стандарти веб-доступності</h2>
+                    <p>Міжнародні стандарти забезпечують єдиний підхід до створення доступних цифрових продуктів. Ось основні стандарти, які варто знати:</p>
+                </div>
+
+                <div class="standards-grid">
+                    <article class="standard-card">
+                        <div class="standard-header">
+                            <div class="standard-icon">
+                                <i class="fab fa-w3c"></i>
+                            </div>
+                            <h3>WCAG 2.1</h3>
+                            <span class="standard-level">AA</span>
+                        </div>
+                        <div class="standard-content">
+                            <p><strong>Web Content Accessibility Guidelines</strong> - основний міжнародний стандарт веб-доступності від W3C.</p>
+                            <ul class="standard-features">
+                                <li>Впізнаваність</li>
+                                <li>Керованість</li>
+                                <li>Зрозумілість</li>
+                                <li>Стабільність</li>
+                            </ul>
+                            <div class="standard-meta">
+                                <span class="meta-item">
+                                    <i class="far fa-calendar"></i>
+                                    Опубліковано: 2018
+                                </span>
+                                <span class="meta-item">
+                                    <i class="fas fa-globe"></i>
+                                    Міжнародний
+                                </span>
+                            </div>
+                            <a href="https://www.w3.org/TR/WCAG21/" class="standard-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                Офіційна специфікація
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="standard-card">
+                        <div class="standard-header">
+                            <div class="standard-icon">
+                                <i class="fas fa-gavel"></i>
+                            </div>
+                            <h3>ADA Title III</h3>
+                            <span class="standard-level">Закон</span>
+                        </div>
+                        <div class="standard-content">
+                            <p><strong>Americans with Disabilities Act</strong> - американське законодавство, що вимагає доступності цифрових продуктів.</p>
+                            <ul class="standard-features">
+                                <li>Юридичні вимоги</li>
+                                <li>Придатність для публічних сайтів</li>
+                                <li>Штрафи за невиконання</li>
+                                <li>Позовна практика</li>
+                            </ul>
+                            <div class="standard-meta">
+                                <span class="meta-item">
+                                    <i class="far fa-calendar"></i>
+                                    Діє з: 1990
+                                </span>
+                                <span class="meta-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    США
+                                </span>
+                            </div>
+                            <a href="#" class="standard-link">
+                                <i class="fas fa-book"></i>
+                                Детальніше про ADA
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="standard-card">
+                        <div class="standard-header">
+                            <div class="standard-icon">
+                                <i class="fas fa-flag-europe"></i>
+                            </div>
+                            <h3>EN 301 549</h3>
+                            <span class="standard-level">ЄС</span>
+                        </div>
+                        <div class="standard-content">
+                            <p><strong>European Standard</strong> - європейський стандарт доступності для інформаційних технологій.</p>
+                            <ul class="standard-features">
+                                <li>Вимоги для публічного сектору</li>
+                                <li>Гармонізація з WCAG</li>
+                                <li>Обов'язковий для держсайтів</li>
+                                <li>Поширюється на ПЗ</li>
+                            </ul>
+                            <div class="standard-meta">
+                                <span class="meta-item">
+                                    <i class="far fa-calendar"></i>
+                                    Діє з: 2025
+                                </span>
+                                <span class="meta-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    ЄС
+                                </span>
+                            </div>
+                            <a href="#" class="standard-link">
+                                <i class="fas fa-book"></i>
+                                Детальніше про стандарт
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="wcag-details">
+                    <h2>WCAG 2.1: Детальний огляд</h2>
+                    <div class="principles-grid">
+                        <div class="principle-card">
+                            <div class="principle-icon">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <h3>Впізнаваність</h3>
+                            <p>Інформація та компоненти інтерфейсу повинні бути представлені таким чином, щоб користувачі могли їх сприймати.</p>
+                            <ul>
+                                <li>Текстовий контент для нетекстового</li>
+                                <li>Субтитри для медіа</li>
+                                <li>Адаптивний до різних пристроїв</li>
+                                <li>Легко сприймається</li>
+                            </ul>
+                        </div>
+
+                        <div class="principle-card">
+                            <div class="principle-icon">
+                                <i class="fas fa-mouse-pointer"></i>
+                            </div>
+                            <h3>Керованість</h3>
+                            <p>Компоненти інтерфейсу та навігація повинні бути керованими різними способами.</p>
+                            <ul>
+                                <li>Доступність з клавіатури</li>
+                                <li>Достатньо часу для виконання</li>
+                                <li>Уникнення контенту, що викликає напади</li>
+                                <li>Легка навігація</li>
+                            </ul>
+                        </div>
+
+                        <div class="principle-card">
+                            <div class="principle-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h3>Зрозумілість</h3>
+                            <p>Інформація та робота інтерфейсу повинні бути зрозумілими для користувачів.</p>
+                            <ul>
+                                <li>Читабельний текст</li>
+                                <li>Передбачувана робота</li>
+                                <li>Допомога у виправленні помилок</li>
+                                <li>Послідовна навігація</li>
+                            </ul>
+                        </div>
+
+                        <div class="principle-card">
+                            <div class="principle-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3>Стабільність</h3>
+                            <p>Контент повинен бути достатньо стабільним для надійної інтерпретації різними технологіями.</p>
+                            <ul>
+                                <li>Сумісність з допоміжними технологіями</li>
+                                <li>Стабільність при оновленнях</li>
+                                <li>Підтримка різних браузерів</li>
+                                <li>Надійна робота</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="compliance-levels">
+                    <h2>Рівні відповідності WCAG</h2>
+                    <div class="levels-grid">
+                        <div class="level-card level-a">
+                            <div class="level-header">
+                                <h3>Рівень A</h3>
+                                <span class="level-badge">Базовий</span>
+                            </div>
+                            <div class="level-content">
+                                <p>Найнижчий рівень доступності. Включає основні вимоги, без яких сайт буде недоступним для багатьох користувачів.</p>
+                                <ul>
+                                    <li>Альтернативні тексти для зображень</li>
+                                    <li>Клавіатурна навігація</li>
+                                    <li>Базова структура документу</li>
+                                    <li>Контрастність тексту 3:1</li>
+                                </ul>
+                                <div class="level-requirements">
+                                    <strong>25 критеріїв успіху</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="level-card level-aa">
+                            <div class="level-header">
+                                <h3>Рівень AA</h3>
+                                <span class="level-badge">Рекомендований</span>
+                            </div>
+                            <div class="level-content">
+                                <p>Рекомендований рівень для більшості веб-сайтів. Забезпечує хороший рівень доступності для широкого кола користувачів.</p>
+                                <ul>
+                                    <li>Контрастність тексту 4.5:1</li>
+                                    <li>Субтитри для відео</li>
+                                    <li>Послідовна навігація</li>
+                                    <li>Попередження про помилки форми</li>
+                                </ul>
+                                <div class="level-requirements">
+                                    <strong>13 додаткових критеріїв</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="level-card level-aaa">
+                            <div class="level-header">
+                                <h3>Рівень AAA</h3>
+                                <span class="level-badge">Високий</span>
+                            </div>
+                            <div class="level-content">
+                                <p>Найвищий рівень доступності. Рекомендується для сайтів, що націлені на широку аудиторію з різними потребами.</p>
+                                <ul>
+                                    <li>Контрастність тексту 7:1</li>
+                                    <li>Аудіо-опис для відео</li>
+                                    <li>Мовні визначення</li>
+                                    <li>Розширені механізми допомоги</li>
+                                </ul>
+                                <div class="level-requirements">
+                                    <strong>23 додаткових критеріїв</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="implementation-guide">
+                    <h2>Практичний посібник з впровадження</h2>
+                    <div class="implementation-steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h3>Оцінка поточного стану</h3>
+                                <p>Проведіть аудит існуючого сайту за допомогою автоматизованих інструментів та експертної оцінки.</p>
+                                <ul>
+                                    <li>Використовуйте WAVE, axe</li>
+                                    <li>Перевірка з екранними читачками</li>
+                                    <li>Тестування клавіатурної навігації</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h3>Планування поліпшень</h3>
+                                <p>Створіть план впровадження доступності з пріоритетами та термінами.</p>
+                                <ul>
+                                    <li>Визначте пріоритетні напрямки</li>
+                                    <li>Встановіть реалістичні терміни</li>
+                                    <li>Розподіліть відповідальність</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h3>Впровадження змін</h3>
+                                <p>Поетапно впроваджуйте поліпшення, починаючи з найважливіших елементів.</p>
+                                <ul>
+                                    <li>Семантична HTML-розмітка</li>
+                                    <li>ARIA-атрибути</li>
+                                    <li>Кольорова контрастність</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h3>Тестування та валідація</h3>
+                                <p>Регулярно тестуйте сайт на відповідність стандартам та вносьте корективи.</p>
+                                <ul>
+                                    <li>Постійний моніторинг</li>
+                                    <li>Тестування з користувачами</li>
+                                    <li>Документування процесу</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Потрібна допомога з доступністю?</h2>
+                    <p>Ми пропонуємо повний спектр послуг з аудиту, консультацій та впровадження доступності</p>
+                    <div class="cta-actions">
+                        <a href="contact.html" class="cta-button primary large">
+                            <i class="fas fa-calendar-check"></i>
+                            Замовити аудит
+                        </a>
+                        <a href="resources.html" class="cta-button secondary large">
+                            <i class="fas fa-download"></i>
+                            Безкоштовні матеріали
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <a href="index.html">
+                            <i class="fas fa-universal-access"></i>
+                            <span>AccessTech</span>
+                        </a>
+                    </div>
+                    <p class="footer-description">
+                        Робимо технології доступними для кожного. Інноваційні рішення для людей з особливими потребами.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Швидкі посилання</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Головна</a></li>
+                        <li><a href="technologies.html">Технології</a></li>
+                        <li><a href="resources.html">Ресурси</a></li>
+                        <li><a href="blog.html">Блог</a></li>
+                        <li><a href="news.html">Новини</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Послуги</h3>
+                    <ul class="footer-links">
+                        <li><a href="accessibility.html">Аудит доступності</a></li>
+                        <li><a href="technologies.html#consulting">Консультації</a></li>
+                        <li><a href="technologies.html#development">Розробка</a></li>
+                        <li><a href="technologies.html#training">Навчання</a></li>
+                        <li><a href="contact.html">Тестування</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Контакти</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-user"></i>
+                            <span>Багрій Анна Володимирівна</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+380975060796">0975060796</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:tester11062017@gmail.com">tester11062017@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Україна</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 AccessTech. Всі права захищені.</p>
+                    <div class="footer-bottom-links">
+                        <a href="privacy.html">Політика конфіденційності</a>
+                        <a href="terms.html">Умови використання</a>
+                        <a href="sitemap.html">Мапа сайту</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="accessibility-widget">
+        <button class="widget-toggle" aria-label="Панель доступності">
+            <i class="fas fa-universal-access"></i>
+        </button>
+        <div class="widget-panel">
+            <h4>Налаштування доступності</h4>
+            <div class="widget-options">
+                <button class="widget-option" data-action="increaseFont">
+                    <i class="fas fa-text-height"></i>
+                    Збільшити текст
+                </button>
+                <button class="widget-option" data-action="decreaseFont">
+                    <i class="fas fa-text-width"></i>
+                    Зменшити текст
+                </button>
+                <button class="widget-option" data-action="highContrast">
+                    <i class="fas fa-adjust"></i>
+                    Високий контраст
+                </button>
+                <button class="widget-option" data-action="grayscale">
+                    <i class="fas fa-palette"></i>
+                    Відтінки сірого
+                </button>
+                <button class="widget-option" data-action="underlineLinks">
+                    <i class="fas fa-underline"></i>
+                    Підкреслені посилання
+                </button>
+                <button class="widget-option" data-action="reset">
+                    <i class="fas fa-redo"></i>
+                    Скинути налаштування
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новини - AccessTech</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Перейти до основного контенту</a>
+
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="index.html" aria-label="AccessTech - головна сторінка">
+                        <i class="fas fa-universal-access"></i>
+                        <span>AccessTech</span>
+                    </a>
+                </div>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Головна</a></li>
+                    <li><a href="technologies.html" class="nav-link"><i class="fas fa-microchip"></i> Технології</a></li>
+                    <li><a href="resources.html" class="nav-link"><i class="fas fa-book"></i> Ресурси</a></li>
+                    <li><a href="blog.html" class="nav-link"><i class="fas fa-blog"></i> Блог</a></li>
+                    <li><a href="news.html" class="nav-link active"><i class="fas fa-newspaper"></i> Новини</a></li>
+                    <li><a href="accessibility.html" class="nav-link"><i class="fas fa-wheelchair"></i> Доступність</a></li>
+                    <li><a href="about.html" class="nav-link"><i class="fas fa-user"></i> Про мене</a></li>
+                    <li><a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> Контакти</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" aria-label="Перемкнути тему">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="font-size-toggle" aria-label="Збільшити текст">
+                        <i class="fas fa-text-height"></i>
+                    </button>
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="page-hero">
+            <div class="container">
+                <div class="page-hero-content">
+                    <h1>Новини доступності</h1>
+                    <p>Актуальні події, оновлення законодавства та інновації у світі доступних технологій</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="news-section">
+            <div class="container">
+                <div class="news-filters">
+                    <div class="filter-group">
+                        <label for="category-filter">Категорія:</label>
+                        <select id="category-filter">
+                            <option value="all">Всі категорії</option>
+                            <option value="legislation">Законодавство</option>
+                            <option value="technology">Технології</option>
+                            <option value="events">Події</option>
+                            <option value="research">Дослідження</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="date-filter">Період:</label>
+                        <select id="date-filter">
+                            <option value="all">За весь час</option>
+                            <option value="week">За тиждень</option>
+                            <option value="month">За місяць</option>
+                            <option value="year">За рік</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="news-grid">
+                    <!-- Featured News -->
+                    <article class="news-item featured" data-category="legislation" data-date="2024-12-15">
+                        <div class="news-image">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 400'%3E%3Crect width='800' height='400' fill='%231e40af'/%3E%3Ctext x='400' y='200' font-family='Arial' font-size='24' fill='white' text-anchor='middle'%3EEuropean Accessibility Act%3C/text%3E%3C/svg%3E" alt="European Accessibility Act">
+                            <div class="news-badge">Головна новина</div>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span class="news-category">Законодавство</span>
+                                <span class="news-date"><i class="far fa-calendar"></i> 15 Грудня 2024</span>
+                            </div>
+                            <h2><a href="news-single.html">Європейський акт про доступність: що зміниться з 2025 року</a></h2>
+                            <p class="news-excerpt">З 2025 року набирає чинності Європейський акт про доступність, який вимагатиме від цифрових продуктів відповідності строгим стандартам. Розбираємося, що це означає для українських компаній...</p>
+                            <div class="news-tags">
+                                <span class="tag">#ЄС</span>
+                                <span class="tag">#законодавство</span>
+                                <span class="tag">#доступність</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Regular News -->
+                    <article class="news-item" data-category="technology" data-date="2024-12-12">
+                        <div class="news-image">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 400'%3E%3Crect width='800' height='400' fill='%2306b6d4'/%3E%3Ctext x='400' y='200' font-family='Arial' font-size='24' fill='white' text-anchor='middle'%3EAI for Accessibility%3C/text%3E%3C/svg%3E" alt="AI for Accessibility">
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span class="news-category">Технології</span>
+                                <span class="news-date"><i class="far fa-calendar"></i> 12 Грудня 2024</span>
+                            </div>
+                            <h2><a href="news-single.html">ШІ від Google тепер може автоматично створювати альт-тексти для зображень</a></h2>
+                            <p class="news-excerpt">Нова технологія на основі штучного інтелекту від Google здатна генерувати точні та змістовні альтернативні тексти для складних зображень...</p>
+                            <div class="news-tags">
+                                <span class="tag">#ШІ</span>
+                                <span class="tag">#Google</span>
+                                <span class="tag">#alt-text</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="news-item" data-category="events" data-date="2024-12-10">
+                        <div class="news-image">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 400'%3E%3Crect width='800' height='400' fill='%238b5cf6'/%3E%3Ctext x='400' y='200' font-family='Arial' font-size='24' fill='white' text-anchor='middle'%3EGlobal Accessibility Day%3C/text%3E%3C/svg%3E" alt="Global Accessibility Day">
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span class="news-category">Події</span>
+                                <span class="news-date"><i class="far fa-calendar"></i> 10 Грудня 2024</span>
+                            </div>
+                            <h2><a href="news-single.html">Всесвітній день доступності: як відзначатимуть у 2025 році</a></h2>
+                            <p class="news-excerpt">Оголошено тему та програму Всесвітнього дня доступності 2025. У цьому році акцент робиться на доступності в освіті та робочих місцях...</p>
+                            <div class="news-tags">
+                                <span class="tag">#подія</span>
+                                <span class="tag">#GAAD</span>
+                                <span class="tag">#освіта</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="news-item" data-category="research" data-date="2024-12-08">
+                        <div class="news-image">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 400'%3E%3Crect width='800' height='400' fill='%2310b981'/%3E%3Ctext x='400' y='200' font-family='Arial' font-size='24' fill='white' text-anchor='middle'%3EResearch Study%3C/text%3E%3C/svg%3E" alt="Research Study">
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span class="news-category">Дослідження</span>
+                                <span class="news-date"><i class="far fa-calendar"></i> 8 Грудня 2024</span>
+                            </div>
+                            <h2><a href="news-single.html">Нове дослідження: доступні веб-сайти мають на 30% вищі показники конверсії</a></h2>
+                            <p class="news-excerpt">Останнє дослідження McKinsey підтверджує: інвестиції в доступність не лише покращують UX, але й безпосередньо впливають на бізнес-показники...</p>
+                            <div class="news-tags">
+                                <span class="tag">#дослідження</span>
+                                <span class="tag">#бізнес</span>
+                                <span class="tag">#ROI</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="news-item" data-category="technology" data-date="2024-12-05">
+                        <div class="news-image">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 400'%3E%3Crect width='800' height='400' fill='%23f59e0b'/%3E%3Ctext x='400' y='200' font-family='Arial' font-size='24' fill='white' text-anchor='middle'%3EApple Vision Pro%3C/text%3E%3C/svg%3E" alt="Apple Vision Pro">
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span class="news-category">Технології</span>
+                                <span class="news-date"><i class="far fa-calendar"></i> 5 Грудня 2024</span>
+                            </div>
+                            <h2><a href="news-single.html">Apple анонсувала нові функції доступності для Vision Pro</a></h2>
+                            <p class="news-excerpt">У оновленні visionOS з'являться унікальні функції для людей з порушенням зору, включаючи аудіо-опис навколишнього середовища...</p>
+                            <div class="news-tags">
+                                <span class="tag">#Apple</span>
+                                <span class="tag">#VisionPro</span>
+                                <span class="tag">#VR</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="news-item" data-category="legislation" data-date="2024-12-01">
+                        <div class="news-image">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 400'%3E%3Crect width='800' height='400' fill='%23ef4444'/%3E%3Ctext x='400' y='200' font-family='Arial' font-size='24' fill='white' text-anchor='middle'%3ELawsuits%3C/text%3E%3C/svg%3E" alt="Lawsuits">
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span class="news-category">Законодавство</span>
+                                <span class="news-date"><i class="far fa-calendar"></i> 1 Грудня 2024</span>
+                            </div>
+                            <h2><a href="news-single.html">Рекордний штраф за порушення доступності: історія позову проти великого ритейлера</a></h2>
+                            <p class="news-excerpt">Суд США призначив рекордний штраф у розмірі $10 мільйонів за системні порушення доступності веб-сайту та мобільного додатку...</p>
+                            <div class="news-tags">
+                                <span class="tag">#позов</span>
+                                <span class="tag">#штраф</span>
+                                <span class="tag">#ADA</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="load-more-container">
+                    <button class="load-more-btn" id="loadMoreNews">
+                        <i class="fas fa-plus"></i>
+                        Завантажити більше новин
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter-section">
+            <div class="container">
+                <div class="newsletter-content">
+                    <h2>Отримуйте новини першими</h2>
+                    <p>Підпишіться на нашу розсилку та отримуйте актуальні новини зі світу доступності щотижня</p>
+                    <form class="newsletter-form large">
+                        <div class="input-group">
+                            <input type="email" placeholder="Ваша email адреса" required>
+                            <button type="submit" class="cta-button primary">
+                                <i class="fas fa-paper-plane"></i>
+                                Підписатися
+                            </button>
+                        </div>
+                        <div class="form-note">
+                            <i class="fas fa-shield-alt"></i>
+                            Ми поважаємо вашу конфіденційність. Ви завжди можете відписатися.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <a href="index.html">
+                            <i class="fas fa-universal-access"></i>
+                            <span>AccessTech</span>
+                        </a>
+                    </div>
+                    <p class="footer-description">
+                        Робимо технології доступними для кожного. Інноваційні рішення для людей з особливими потребами.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Швидкі посилання</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Головна</a></li>
+                        <li><a href="technologies.html">Технології</a></li>
+                        <li><a href="resources.html">Ресурси</a></li>
+                        <li><a href="blog.html">Блог</a></li>
+                        <li><a href="news.html">Новини</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Послуги</h3>
+                    <ul class="footer-links">
+                        <li><a href="accessibility.html">Аудит доступності</a></li>
+                        <li><a href="technologies.html#consulting">Консультації</a></li>
+                        <li><a href="technologies.html#development">Розробка</a></li>
+                        <li><a href="technologies.html#training">Навчання</a></li>
+                        <li><a href="contact.html">Тестування</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Контакти</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-user"></i>
+                            <span>Багрій Анна Володимирівна</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+380975060796">0975060796</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:tester11062017@gmail.com">tester11062017@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Україна</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 AccessTech. Всі права захищені.</p>
+                    <div class="footer-bottom-links">
+                        <a href="privacy.html">Політика конфіденційності</a>
+                        <a href="terms.html">Умови використання</a>
+                        <a href="sitemap.html">Мапа сайту</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="accessibility-widget">
+        <button class="widget-toggle" aria-label="Панель доступності">
+            <i class="fas fa-universal-access"></i>
+        </button>
+        <div class="widget-panel">
+            <h4>Налаштування доступності</h4>
+            <div class="widget-options">
+                <button class="widget-option" data-action="increaseFont">
+                    <i class="fas fa-text-height"></i>
+                    Збільшити текст
+                </button>
+                <button class="widget-option" data-action="decreaseFont">
+                    <i class="fas fa-text-width"></i>
+                    Зменшити текст
+                </button>
+                <button class="widget-option" data-action="highContrast">
+                    <i class="fas fa-adjust"></i>
+                    Високий контраст
+                </button>
+                <button class="widget-option" data-action="grayscale">
+                    <i class="fas fa-palette"></i>
+                    Відтінки сірого
+                </button>
+                <button class="widget-option" data-action="underlineLinks">
+                    <i class="fas fa-underline"></i>
+                    Підкреслені посилання
+                </button>
+                <button class="widget-option" data-action="reset">
+                    <i class="fas fa-redo"></i>
+                    Скинути налаштування
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // News filtering and loading
+        document.addEventListener('DOMContentLoaded', function() {
+            const categoryFilter = document.getElementById('category-filter');
+            const dateFilter = document.getElementById('date-filter');
+            const newsItems = document.querySelectorAll('.news-item');
+            const loadMoreBtn = document.getElementById('loadMoreNews');
+
+            let visibleItems = 6;
+
+            function filterNews() {
+                const category = categoryFilter.value;
+                const dateRange = dateFilter.value;
+                const currentDate = new Date();
+
+                newsItems.forEach((item, index) => {
+                    const itemCategory = item.dataset.category;
+                    const itemDate = new Date(item.dataset.date);
+                    let shouldShow = true;
+
+                    // Category filter
+                    if (category !== 'all' && itemCategory !== category) {
+                        shouldShow = false;
+                    }
+
+                    // Date filter
+                    if (dateRange !== 'all') {
+                        const timeDiff = currentDate - itemDate;
+                        const daysDiff = timeDiff / (1000 * 60 * 60 * 24);
+
+                        if (dateRange === 'week' && daysDiff > 7) shouldShow = false;
+                        if (dateRange === 'month' && daysDiff > 30) shouldShow = false;
+                        if (dateRange === 'year' && daysDiff > 365) shouldShow = false;
+                    }
+
+                    // Show/hide based on filters and visible items
+                    if (shouldShow && index < visibleItems) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+
+                // Show/hide load more button
+                if (visibleItems >= newsItems.length) {
+                    loadMoreBtn.style.display = 'none';
+                } else {
+                    loadMoreBtn.style.display = 'block';
+                }
+            }
+
+            // Event listeners
+            categoryFilter.addEventListener('change', filterNews);
+            dateFilter.addEventListener('change', filterNews);
+
+            loadMoreBtn.addEventListener('click', function() {
+                visibleItems += 3;
+                filterNews();
+            });
+
+            // Newsletter form
+            const newsletterForm = document.querySelector('.newsletter-form');
+            if (newsletterForm) {
+                newsletterForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const email = this.querySelector('input[type="email"]').value;
+                    const btn = this.querySelector('button');
+                    
+                    btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Відправка...';
+                    btn.disabled = true;
+
+                    setTimeout(() => {
+                        btn.innerHTML = '<i class="fas fa-check"></i> Підписано!';
+                        this.reset();
+                        
+                        setTimeout(() => {
+                            btn.innerHTML = '<i class="fas fa-paper-plane"></i> Підписатися';
+                            btn.disabled = false;
+                        }, 2000);
+                    }, 1500);
+                });
+            }
+
+            // Initial filter
+            filterNews();
+        });
+    </script>
+</body>
+</html>
